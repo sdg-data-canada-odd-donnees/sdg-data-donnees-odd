@@ -269,18 +269,18 @@
   1-a-2:
     base_value: 62.39
     base_year: 2015.0
-    current_value: 60.9
-    current_year: 2024.0
+    current_value: 61.5
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: -0.0026821556210786524
-    score: -2.8352694526348317
+    progress_value: -0.0014357514522981285
+    score: -2.679468931537266
     sign: 1
     status: deterioration
     target: null
     target_year: 2030.0
   progress_status: deterioration
-  score: -2.8352694526348317
+  score: -2.679468931537266
 1-b-1:
   progress_status: ''
   score: null
@@ -524,11 +524,11 @@
   11-4-1:
     base_value: 202.21542
     base_year: 2015.0
-    current_value: 274.78833
-    current_year: 2024.0
+    current_value: 285.56334
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: 0.0346613444142887
+    progress_value: 0.035115515437197375
     score: 5.0
     sign: 1
     status: substantial_progress
@@ -591,18 +591,18 @@
   11-6-2:
     base_value: 7.2
     base_year: 2015.0
-    current_value: 6.0
-    current_year: 2020.0
+    current_value: 9.5
+    current_year: 2023.0
     direction: -1
     limit: null
-    progress_value: 0.03580749599737276
-    score: 5.0
+    progress_value: -0.0352586993763877
+    score: -5.0
     sign: 1
-    status: substantial_progress
+    status: deterioration
     target: null
     target_year: 2030.0
-  progress_status: substantial_progress
-  score: 5.0
+  progress_status: deterioration
+  score: -5.0
 11-7-1:
   progress_status: ''
   score: null
@@ -934,11 +934,11 @@
   14-5-1:
     base_value: 0.9
     base_year: 2015.0
-    current_value: 14.7
-    current_year: 2023.0
+    current_value: 15.5
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: 2.3996836108900683
+    progress_value: 1.890839431035332
     score: 5.0
     sign: 1
     status: target_achieved
@@ -3324,10 +3324,10 @@
     base_value: 3.68
     base_year: 2015.0
     current_value: 3.72
-    current_year: 2022.0
+    current_year: 2023.0
     direction: -1
     limit: null
-    progress_value: -0.011344161260870234
+    progress_value: -0.009925182787253297
     score: 5.0
     sign: 1
     status: target_achieved
@@ -3617,10 +3617,10 @@
     base_value: 1.41
     base_year: 2015.0
     current_value: 0.36
-    current_year: 2023.0
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: 0.15688770324349988
+    progress_value: 0.14074834667274283
     score: 5.0
     sign: 1
     status: substantial_progress
@@ -3883,11 +3883,11 @@
   9-4-1:
     base_value: 0.36
     base_year: 2015.0
-    current_value: 0.3
-    current_year: 2022.0
+    current_value: 0.28
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: 0.025709667087206012
+    progress_value: 0.02753755904814159
     score: 5.0
     sign: 1
     status: substantial_progress
