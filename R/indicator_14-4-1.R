@@ -9,7 +9,7 @@ library(tidyr)
 # Get data from source
 # To fetch older or newer versions, change the year in the URL
 
-national_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/harvest-levels-of-key-fish-stocks/2026/1_Fish-harvest-year%20.csv"
+national_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/sustainable-fish-harvest/2025/1_Fish-harvest-year%20.csv"
 
 stocks_data_2025_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/sustainable-fish-harvest/2025/3_Fish-harvest-group.csv"
 stocks_data_2024_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/sustainable-fish-harvest/2024/3_Fish-harvest-group.csv"
