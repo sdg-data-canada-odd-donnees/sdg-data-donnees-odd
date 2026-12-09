@@ -8,7 +8,7 @@ library(dplyr)
 library(stringr)
 library(tidyr)
 
-ilostat <- read.csv("https://rplumber.ilo.org/data/indicator/?id=SDG_0882_NOC_RT_A&ref_area=CAN&timefrom=2015&timeto=2023&type=code&format=.csv")
+ilostat <- read.csv("https://rplumber.ilo.org/data/indicator/?id=SDG_0882_NOC_RT_A&ref_area=CAN&timefrom=2015&timeto=2024&type=code&format=.csv")
 
 data_final <-
   ilostat %>%

@@ -89,18 +89,18 @@
   1-3-1 / Proportion of workers covered in case of employment injury:
     base_value: 85.07
     base_year: 2015.0
-    current_value: 83.42
-    current_year: 2022.0
+    current_value: 83.97
+    current_year: 2025.0
     direction: 1
     limit: 100
-    progress_value: -0.0027941402774355195
-    score: -2.84926753467944
+    progress_value: -0.0013006389143096486
+    score: -2.662579864288706
     sign: 1
     status: deterioration
     target: null
     target_year: 2030.0
   progress_status: limited_progress
-  score: -0.9229165765750275
+  score: -0.8606873531114494
 1-4-1:
   1-4-1 / Access to basic drinking water services:
     base_value: 98.8
@@ -269,18 +269,18 @@
   1-a-2:
     base_value: 62.39
     base_year: 2015.0
-    current_value: 60.9
-    current_year: 2024.0
+    current_value: 61.5
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: -0.0026821556210786524
-    score: -2.8352694526348317
+    progress_value: -0.0014357514522981285
+    score: -2.679468931537266
     sign: 1
     status: deterioration
     target: null
     target_year: 2030.0
   progress_status: deterioration
-  score: -2.8352694526348317
+  score: -2.679468931537266
 1-b-1:
   progress_status: ''
   score: null
@@ -524,11 +524,11 @@
   11-4-1:
     base_value: 202.21542
     base_year: 2015.0
-    current_value: 274.78833
-    current_year: 2024.0
+    current_value: 285.56334
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: 0.0346613444142887
+    progress_value: 0.035115515437197375
     score: 5.0
     sign: 1
     status: substantial_progress
@@ -934,11 +934,11 @@
   14-5-1:
     base_value: 0.9
     base_year: 2015.0
-    current_value: 14.7
-    current_year: 2023.0
+    current_value: 15.5
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: 2.3996836108900683
+    progress_value: 1.890839431035332
     score: 5.0
     sign: 1
     status: target_achieved
@@ -3324,10 +3324,10 @@
     base_value: 3.68
     base_year: 2015.0
     current_value: 3.72
-    current_year: 2022.0
+    current_year: 2023.0
     direction: -1
     limit: null
-    progress_value: -0.011344161260870234
+    progress_value: -0.009925182787253297
     score: 5.0
     sign: 1
     status: target_achieved
@@ -3394,7 +3394,7 @@
     base_value: 100.0
     base_year: 2015.0
     current_value: 100.0
-    current_year: 2023.0
+    current_year: 2024.0
     direction: 1
     limit: null
     progress_value: null
@@ -3407,13 +3407,13 @@
   score: 5.0
 7-1-2:
   7-1-2:
-    base_value: 100.0
+    base_value: 99.0
     base_year: 2015.0
     current_value: 100.0
-    current_year: 2022.0
+    current_year: 2024.0
     direction: 1
     limit: null
-    progress_value: null
+    progress_value: 1.6670389983345333
     score: 5.0
     sign: 1
     status: target_achieved

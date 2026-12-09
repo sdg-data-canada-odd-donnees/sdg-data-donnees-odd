@@ -6,9 +6,9 @@ library(readr)
 library(tidyr)
 
 # Get data from source
-national_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/air-quality/2023/2-pm25-average-national-2024-en.csv"
+national_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/air-quality/2026/EN/2-pm25-average-national-2026-en.csv"
 
-regional_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/air-quality/2023/3-pm25-average-regional-2024-en.csv"
+regional_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/air-quality/2026/EN/3-pm25-average-regional-2026-en.csv"
 
 city_data_url <- "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/air-quality/2023/Pollutant%20concentrations%20for%20selected%20Canadian%20urban%20areas%2c%202006-2020.csv"
 
