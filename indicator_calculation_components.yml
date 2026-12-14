@@ -591,18 +591,18 @@
   11-6-2:
     base_value: 7.2
     base_year: 2015.0
-    current_value: 9.5
-    current_year: 2023.0
+    current_value: 6.0
+    current_year: 2020.0
     direction: -1
     limit: null
-    progress_value: -0.0352586993763877
-    score: -5.0
+    progress_value: 0.03580749599737276
+    score: 5.0
     sign: 1
-    status: deterioration
+    status: substantial_progress
     target: null
     target_year: 2030.0
-  progress_status: deterioration
-  score: -5.0
+  progress_status: substantial_progress
+  score: 5.0
 11-7-1:
   progress_status: ''
   score: null
@@ -918,18 +918,18 @@
   14-4-1:
     base_value: 95.5974842767296
     base_year: 2015.0
-    current_value: 96.4646465
-    current_year: 2024.0
+    current_value: 97.4874371859297
+    current_year: 2023.0
     direction: 1
     limit: null
-    progress_value: 0.3339375412127355
-    score: -1.1085824470288952
+    progress_value: 0.8150538567318096
+    score: 1.5361481932496428
     sign: 1
-    status: limited_progress
+    status: moderate_progress
     target: 100.0
     target_year: 2030.0
-  progress_status: limited_progress
-  score: -1.1085824470288952
+  progress_status: moderate_progress
+  score: 1.5361481932496428
 14-5-1:
   14-5-1:
     base_value: 0.9
@@ -3617,10 +3617,10 @@
     base_value: 1.41
     base_year: 2015.0
     current_value: 0.36
-    current_year: 2024.0
+    current_year: 2023.0
     direction: -1
     limit: null
-    progress_value: 0.14074834667274283
+    progress_value: 0.15688770324349988
     score: 5.0
     sign: 1
     status: substantial_progress
@@ -3883,11 +3883,11 @@
   9-4-1:
     base_value: 0.36
     base_year: 2015.0
-    current_value: 0.28
-    current_year: 2024.0
+    current_value: 0.3
+    current_year: 2022.0
     direction: -1
     limit: null
-    progress_value: 0.02753755904814159
+    progress_value: 0.025709667087206012
     score: 5.0
     sign: 1
     status: substantial_progress
