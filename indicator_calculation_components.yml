@@ -918,18 +918,18 @@
   14-4-1:
     base_value: 95.5974842767296
     base_year: 2015.0
-    current_value: 97.4874371859297
-    current_year: 2023.0
+    current_value: 96.4646464646465
+    current_year: 2024.0
     direction: 1
     limit: null
-    progress_value: 0.8150538567318096
-    score: 1.5361481932496428
+    progress_value: 0.33393752765289947
+    score: -1.1085825035286638
     sign: 1
-    status: moderate_progress
+    status: limited_progress
     target: 100.0
     target_year: 2030.0
-  progress_status: moderate_progress
-  score: 1.5361481932496428
+  progress_status: limited_progress
+  score: -1.1085825035286638
 14-5-1:
   14-5-1:
     base_value: 0.9
@@ -3617,10 +3617,10 @@
     base_value: 1.41
     base_year: 2015.0
     current_value: 0.36
-    current_year: 2023.0
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: 0.15688770324349988
+    progress_value: 0.14074834667274283
     score: 5.0
     sign: 1
     status: substantial_progress
