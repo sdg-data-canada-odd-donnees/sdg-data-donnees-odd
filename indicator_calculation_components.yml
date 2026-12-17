@@ -918,18 +918,18 @@
   14-4-1:
     base_value: 95.5974842767296
     base_year: 2015.0
-    current_value: 97.4874371859297
-    current_year: 2023.0
+    current_value: 96.4646464646465
+    current_year: 2024.0
     direction: 1
     limit: null
-    progress_value: 0.8150538567318096
-    score: 1.5361481932496428
+    progress_value: 0.33393752765289947
+    score: -1.1085825035286638
     sign: 1
-    status: moderate_progress
+    status: limited_progress
     target: 100.0
     target_year: 2030.0
-  progress_status: moderate_progress
-  score: 1.5361481932496428
+  progress_status: limited_progress
+  score: -1.1085825035286638
 14-5-1:
   14-5-1:
     base_value: 0.9
@@ -1900,66 +1900,66 @@
   3-3-2:
     base_value: 4.6
     base_year: 2015.0
-    current_value: 5.53
-    current_year: 2023.0
+    current_value: 6.08
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: -0.22885130999917572
-    score: -3.4535547533735653
+    progress_value: -0.30941173709552916
+    score: -3.7892258849559415
     sign: 1
     status: deterioration
     target: 0.92
     target_year: 2030.0
   progress_status: deterioration
-  score: -3.4535547533735653
+  score: -3.7892258849559415
 3-3-3:
   3-3-3:
     base_value: 1.55
     base_year: 2015.0
-    current_value: 2.2
-    current_year: 2023.0
+    current_value: 1.92
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: -0.31445037165218187
-    score: -3.810220363563146
+    progress_value: -0.16914984783872555
+    score: -3.2047966709896176
     sign: 1
     status: deterioration
     target: 0.155
     target_year: 2030.0
   progress_status: deterioration
-  score: -3.810220363563146
+  score: -3.2047966709896176
 3-3-4:
   3-3-4:
     base_value: 0.73
     base_year: 2015.0
-    current_value: 0.32
-    current_year: 2023.0
+    current_value: 0.85
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: 0.6883470841079962
-    score: 0.6310943870750059
+    progress_value: -0.11984186218937655
+    score: -2.999345087184475
     sign: 1
-    status: moderate_progress
+    status: deterioration
     target: 0.073
     target_year: 2030.0
-  progress_status: moderate_progress
-  score: 0.6310943870750059
+  progress_status: deterioration
+  score: -2.999345087184475
 3-3-5:
   3-3-5:
     base_value: 4.0
     base_year: 2010.0
-    current_value: 3.0
-    current_year: 2023.0
+    current_value: 2.0
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: 0.20125535865133842
-    score: -1.6614292971074682
+    progress_value: 0.44418633283281445
+    score: -0.6492088069855122
     sign: 1
     status: limited_progress
     target: 0.4
     target_year: 2030.0
   progress_status: limited_progress
-  score: -1.6614292971074682
+  score: -0.6492088069855122
 3-4-1:
   3-4-1 / Aortic aneurysm and dissection / All ages / Both sexes:
     base_value: 4.2
@@ -3241,20 +3241,20 @@
   score: null
 6-1-1:
   6-1-1:
-    base_value: 98.82
+    base_value: 97.81470004595016
     base_year: 2015.0
-    current_value: 99.04
-    current_year: 2022.0
+    current_value: 96.89032265634896
+    current_year: 2024.0
     direction: 1
     limit: null
-    progress_value: 0.4013545340426752
-    score: -0.8276760630043856
+    progress_value: -0.7153276812074293
+    score: -5.0
     sign: 1
-    status: limited_progress
+    status: deterioration
     target: 100.0
     target_year: 2030.0
-  progress_status: limited_progress
-  score: -0.8276760630043856
+  progress_status: deterioration
+  score: -5.0
 6-2-1:
   progress_status: ''
   score: null
@@ -3617,10 +3617,10 @@
     base_value: 1.41
     base_year: 2015.0
     current_value: 0.36
-    current_year: 2023.0
+    current_year: 2024.0
     direction: -1
     limit: null
-    progress_value: 0.15688770324349988
+    progress_value: 0.14074834667274283
     score: 5.0
     sign: 1
     status: substantial_progress
