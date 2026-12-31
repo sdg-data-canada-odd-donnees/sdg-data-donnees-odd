@@ -1,13 +1,13 @@
 Indicator,Disaggregations,Number of disaggregations
 #1-2-1,"Geography, Persons in low income",2
 #1-3-1,"Geography, Series",2
-#1-4-1,"Sources of waste for disposal, Geography, Units, Series, Basic services, Proficiency level, Sex",7
+#1-4-1,"Geography, Units, Series, Basic services, Sources of waste for disposal, Proficiency level, Sex",7
 #1-5-1,"Units, Type of natural disaster",2
 #1-5-2,Type of natural disaster,1
 #1-a-1,Poverty reduction aid type,1
 #10-1-1,"Geography, Series, Household income quintile, Household income decile",4
 #10-2-1,"Geography, Persons in low income",2
-#10-3-1,"Geography, Series, Area, Gender, Age group, Visible minority, Immigrant status, Highest level of education, Discrimination indicators, Indigenous identity, Disability, LGBTQ2+, Main activity",13
+#10-3-1,"Geography, Area, Series, Gender, Age group, Visible minority, Highest level of education, Immigrant status, Indigenous identity, Disability, Discrimination indicators, LGBTQ2+, Main activity",13
 #10-4-1,Geography,1
 #10-5-1,Indicator,1
 #10-7-2,Policy domain,1
@@ -19,7 +19,7 @@ Indicator,Disaggregations,Number of disaggregations
 #11-4-1,"Geography, Type of heritage, Level of government",3
 #11-5-1,"Units, Type of natural disaster",2
 #11-5-2,Type of natural disaster,1
-#11-6-1,"Sources of waste for disposal, Geography",2
+#11-6-1,"Geography, Sources of waste for disposal",2
 #11-6-2,Geography,1
 #11-7-2,"Sex, Unwanted or inappropriate behaviour",2
 #12-5-1,"Geography, Type of materials diverted, Sources of materials prepared for recycling",3
@@ -38,15 +38,15 @@ Indicator,Disaggregations,Number of disaggregations
 #15-a-1,Units,1
 #15-b-1,Units,1
 #16-1-1,"Geography, Gender, Indigenous identity",3
-#16-1-3,"Series, Gender, Age group, Sexual orientation, First Nations, Métis, or Inuit identity, Visible minority, Person with disability, Immigrant status, Marital status, Type of crime",10
+#16-1-3,"Series, Gender, Age group, Visible minority, Immigrant status, Sexual orientation, First Nations, Métis, or Inuit identity, Person with disability, Marital status, Type of crime",10
 #16-1-4,"Visible minority, Sociodemographic characteristics",2
 #16-10-2,Component,1
-#16-2-1,"Geography, Gender, Age group, Sexual orientation, Visible minority, Immigrant status, Indigenous identity, Disability, Type of childhood maltreatment",9
+#16-2-1,"Geography, Gender, Age group, Visible minority, Type of childhood maltreatment, Immigrant status, Indigenous identity, Disability, Sexual orientation",9
 #16-2-3,"Geography, Gender, Age group",3
 #16-3-1,"Series, Type of victimization, Type of violence",3
 #16-3-3,Resolution mechanism,1
 #16-7-2,"Visible minority, Institutions, Selected sociodemographic characteristics",3
-#16-b-1,"Geography, Series, Area, Gender, Age group, Visible minority, Immigrant status, Highest level of education, Discrimination indicators, Indigenous identity, Disability, LGBTQ2+, Main activity",13
+#16-b-1,"Geography, Area, Series, Gender, Age group, Visible minority, Highest level of education, Immigrant status, Indigenous identity, Disability, Discrimination indicators, LGBTQ2+, Main activity",13
 #17-1-1,Component,1
 #17-14-1,Theme,1
 #17-18-1,"Series, Elements, Data categories, Pillar",4
@@ -55,10 +55,10 @@ Indicator,Disaggregations,Number of disaggregations
 #17-6-1,"Geography, Units, Series, Population centres",4
 #17-8-1,"Geography, Age group",2
 #2-1-1,Units,1
-#2-1-2,"Geography, Gender, Age group, Visible minority, Household food security status, Economic family type, Indigenous population",7
+#2-1-2,"Geography, Household food security status, Gender, Age group, Economic family type, Visible minority, Indigenous population",7
 #2-2-3,"Population group, Severity",2
-#2-3-1,"Characteristics, Size",2
-#2-3-2,"Characteristics, Size",2
+#2-3-1,"Size, Characteristics",2
+#2-3-2,"Size, Characteristics",2
 #2-4-1,"Units, Series",2
 #2-5-1,"Units, Series",2
 #2-5-2,Units,1
@@ -91,13 +91,13 @@ Indicator,Disaggregations,Number of disaggregations
 #4-1-2,"Geography, Gender, Graduation rate",3
 #4-2-2,Sex,1
 #4-3-1,"Geography, Age group, Type of institution attended",3
-#4-4-1,"Age group, Highest level of education, Activity related to digital skills",3
+#4-4-1,"Age group, Activity related to digital skills, Highest level of education",3
 #4-5-1,"Units, Series, Sex, Age group, Highest level of education, Location",6
 #4-6-1,"Geography, Proficiency level, Gender, Age group, Skill",5
 #4-7-1,Series,1
 #4-a-1,"Series, Education level",2
 #5-2-1,"Type of intimate partner violence, Selected characteristics",2
-#5-2-2,"Geography, Age group, Sexual orientation, Visible minority, Marital status, Indigenous identity, Disability, Employed in past 12 months, Educational status",9
+#5-2-2,"Geography, Age group, Visible minority, Indigenous identity, Disability, Sexual orientation, Marital status, Employed in past 12 months, Educational status",9
 #5-4-1,"Geography, Gender, Age group, Activity group",4
 #5-5-1,"Geography, Government, Elected officials",3
 #5-5-2,"Geography, Occupation",2
@@ -127,7 +127,7 @@ Indicator,Disaggregations,Number of disaggregations
 #9-2-1,"Geography, Units, Series",3
 #9-2-2,"Geography, Industry",2
 #9-3-1,"Industry, Size",2
-#9-3-2,"Geography, Series, Industry, Employment size, Age of primary decision maker, Demographic characteristics",6
+#9-3-2,"Geography, Series, Employment size, Industry, Age of primary decision maker, Demographic characteristics",6
 #9-5-1,Geography,1
 #9-a-1,"Units, Measure",2
 #9-b-1,Geography,1
